@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the corresponding article."
+title: "Code for: Integrated multi-scale network analysis of proteomic and metabolomic profiles uncovers metabolic dysregulation module and candidate tissue-associated biomarkers for gastric cancer"
+version: 1.0.0
+license: MIT
+date-released: "2026-12-03"
+authors:
+  - family-names: "Wu"
+    given-names: "Luying"
+  - family-names: "Chen"
+    given-names: "Yuqi"
+  - family-names: "Shi"
+    given-names: "Tongguo"
+  - family-names: "Yan"
+    given-names: "Wenying"
+  - family-names: "Chen"
+    given-names: "Weichang"
